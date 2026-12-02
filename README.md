@@ -39,6 +39,7 @@ See `btenforce.env`
 # Safari Prevention
 Most schools prefer students use Google Chrome due to the robust feature set designed spcificaly with schools in mind. The problem is macOS does not have an easy way to restrict its usage by end-users. `btenforce` effectively prevents Safari from being used because if the app is detected, it's killed. Hopefully Apple adds more robust web browser restrictions in a future version of macOS. 
 
+## ⚠️ CAUTION: Installation Timing
 Ensure that `btenforce` is installed after any workflows that require Safari such as before Chrome (or another browser) is installed. `btenforce` should not be enabled early in the enrollment process with `$SAFARI_CONTROL` set to `enforce`.
 
 ## Safari Control Methods
